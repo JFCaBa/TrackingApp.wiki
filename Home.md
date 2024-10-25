@@ -52,5 +52,4 @@
 
 ## Contributing
 - [How to Contribute](contributing)
-- [PR Process](pull-requests)
 - [Bug Reports](bug-reports)
