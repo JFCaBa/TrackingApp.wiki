@@ -1,4 +1,4 @@
-### TrackingApp Debug Guide
+# TrackingApp Debug Guide
 
 ---
 
