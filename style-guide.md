@@ -70,16 +70,6 @@ LocationManager+Geofencing.swift
 LocationManager+CoreData.swift
 ```
 
-### Group Organization
-```
-Features/
-  Map/
-    Views/
-    ViewModels/
-    Models/
-    Extensions/
-```
-
 ## Coding Patterns
 
 ### Use of Self
