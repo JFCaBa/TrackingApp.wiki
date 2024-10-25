@@ -1,11 +1,4 @@
-### **Table of Contents**
-1. [Build Errors](#build-errors)
-2. [GPS and Location Tracking Issues](#gps-and-location-tracking-issues)
-3. [Notification Issues](#notification-issues)
-4. [Background Task Issues](#background-task-issues)
-5. [UI Testing Errors](#ui-testing-errors)
-6. [Common CoreData Issues](#common-coredata-issues)
-7. [Other Troubleshooting Tips](#other-troubleshooting-tips)
+### TrackingApp Debug Guide
 
 ---
 
