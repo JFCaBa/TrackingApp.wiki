@@ -57,6 +57,7 @@ func updateTrip(_ trip: TripEntity)
 
 // Delete
 func deleteTrip(_ trip: TripEntity)
+func deleteAllTrips()
 ```
 
 ## Background Operations
