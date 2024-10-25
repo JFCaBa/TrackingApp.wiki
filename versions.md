@@ -76,7 +76,7 @@ Technical Enhancements:
 
 ## Version 1.2.0 (Build 4) - Major Update
 ```markdown
-Planned: December 1, 2024
+Planned: December 1, 2025
 
 New Features:
 • Trip goals and achievements
